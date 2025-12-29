@@ -1,6 +1,6 @@
 # Frame of Scents - Fragrance E-commerce Application
 
-Frame of Scents is a web application, made by Phan Hoang An Vu (aka Martelle - student ID: 104775412) for browsing and purchasing fragrances. This project consists of a PHP backend API and a Vue.js - Bootstrap - Vite frontend.
+Frame of Scents is a web application, made by Phan Hoang An Vu (aka Han or Martelle) for browsing and purchasing fragrances. This project consists of a PHP backend API and a Vue.js - Bootstrap - Vite frontend.
 
 ## Project Overview
 
